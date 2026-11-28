@@ -10,7 +10,7 @@ use Ronappleton\Tile38PhpClient\Tests\Support\RedisStub;
 
 class UtilityCommandTest extends CommandTestCase
 {
-    protected const COMMANDS = [
+    protected const array COMMANDS = [
         'test' => [],
     ];
 
