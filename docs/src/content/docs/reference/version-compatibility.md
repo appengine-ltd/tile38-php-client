@@ -5,9 +5,11 @@ description:
   the integration suite.
 ---
 
-The integration test suite runs every command against Tile38 `1.13.0`, `1.17.0`,
-`1.22.0`, `1.25.0`, `1.30.0`, `1.33.0`, and `1.38.0`. The versions below are the
-first release each command or option is known to work with.
+The client supports Tile38 `1.13.0` and newer. Commands and options introduced
+later require their listed minimum version. The integration suite tests the
+supported range at Tile38 `1.13.0`, `1.17.0`, `1.22.0`, `1.25.0`, `1.30.0`,
+`1.33.0`, and `1.38.0`. The versions below are the first release each command or
+option is known to work with.
 
 ## Commands by minimum version
 
