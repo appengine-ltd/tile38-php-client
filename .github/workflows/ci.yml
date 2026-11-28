@@ -16,6 +16,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Provide sudo compatibility on the root runner
+        run: |
+          if [ "$(id -u)" -eq 0 ] && ! command -v sudo >/dev/null 2>&1; then
+            mkdir -p "$RUNNER_TEMP/appengine-bin"
+            printf '#!/bin/sh\nexec "$@"\n' > "$RUNNER_TEMP/appengine-bin/sudo"
+            chmod +x "$RUNNER_TEMP/appengine-bin/sudo"
+            echo "$RUNNER_TEMP/appengine-bin" >> "$GITHUB_PATH"
+          fi
+
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
@@ -46,6 +55,15 @@ jobs:
           - 9851:9851
     steps:
       - uses: actions/checkout@v4
+
+      - name: Provide sudo compatibility on the root runner
+        run: |
+          if [ "$(id -u)" -eq 0 ] && ! command -v sudo >/dev/null 2>&1; then
+            mkdir -p "$RUNNER_TEMP/appengine-bin"
+            printf '#!/bin/sh\nexec "$@"\n' > "$RUNNER_TEMP/appengine-bin/sudo"
+            chmod +x "$RUNNER_TEMP/appengine-bin/sudo"
+            echo "$RUNNER_TEMP/appengine-bin" >> "$GITHUB_PATH"
+          fi
 
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
