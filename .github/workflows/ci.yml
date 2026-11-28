@@ -19,11 +19,16 @@ jobs:
 
       - name: Provide sudo compatibility on the root runner
         run: |
+          printf 'Runner identity: uid=%s user=%s\n' "$(id -u)" "$(id -un)"
+          printf 'sudo executable: %s\n' "$(command -v sudo || echo missing)"
           if [ "$(id -u)" -eq 0 ] && ! command -v sudo >/dev/null 2>&1; then
             mkdir -p "$RUNNER_TEMP/appengine-bin"
             printf '#!/bin/sh\nexec "$@"\n' > "$RUNNER_TEMP/appengine-bin/sudo"
             chmod +x "$RUNNER_TEMP/appengine-bin/sudo"
             echo "$RUNNER_TEMP/appengine-bin" >> "$GITHUB_PATH"
+          elif ! command -v sudo >/dev/null 2>&1; then
+            echo '::error::The runner user is not root and sudo is not installed on the host.'
+            exit 1
           fi
 
       - name: Setup PHP
@@ -59,11 +64,16 @@ jobs:
 
       - name: Provide sudo compatibility on the root runner
         run: |
+          printf 'Runner identity: uid=%s user=%s\n' "$(id -u)" "$(id -un)"
+          printf 'sudo executable: %s\n' "$(command -v sudo || echo missing)"
           if [ "$(id -u)" -eq 0 ] && ! command -v sudo >/dev/null 2>&1; then
             mkdir -p "$RUNNER_TEMP/appengine-bin"
             printf '#!/bin/sh\nexec "$@"\n' > "$RUNNER_TEMP/appengine-bin/sudo"
             chmod +x "$RUNNER_TEMP/appengine-bin/sudo"
             echo "$RUNNER_TEMP/appengine-bin" >> "$GITHUB_PATH"
+          elif ! command -v sudo >/dev/null 2>&1; then
+            echo '::error::The runner user is not root and sudo is not installed on the host.'
+            exit 1
           fi
 
       - name: Setup PHP
