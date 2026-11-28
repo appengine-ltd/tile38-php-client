@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace Ronappleton\Tile38PhpClient\Commands\Objects;
 
 use JsonException;
-use RonAppleton\GeoJson\Abstracts\GeoJsonObject as BaseGeoJsonObject;
-use RonAppleton\GeoJson\Enums\GeoJsonType;
+use AppEngine\GeoJson\Abstracts\GeoJsonObject as BaseGeoJsonObject;
+use AppEngine\GeoJson\Enums\GeoJsonType;
 use Ronappleton\Tile38PhpClient\Commands\Interfaces\CommandObject;
 use Ronappleton\Tile38PhpClient\Exceptions\InvalidGeoJson;
 

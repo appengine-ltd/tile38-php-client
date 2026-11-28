@@ -1,28 +1,36 @@
-# tile38-php-client
+# Tile38 PHP Client
 
-A php client for the Tile38 Ultra Fast Geospatial Database
+A PHP client library from [App Engine Ltd](https://github.com/appengine-ltd) for building
+applications with the [Tile38](https://github.com/tidwall/tile38) geospatial database. It provides
+a typed command API for Tile38 operations, connection management, pipelines, geofencing, and
+structured GeoJSON values.
 
-[![License](http://poser.pugx.org/ronappleton/tile38-php-client/license)](https://packagist.org/packages/ronappleton/tile38-php-client)
-[![PHP Version Require](http://poser.pugx.org/ronappleton/tile38-php-client/require/php)](https://packagist.org/packages/ronappleton/tile38-php-client)
-[![Codacy Badge](https://app.codacy.com/project/badge/Grade/71b6bf0f18b743fc97e6feadc42e7a1a)](https://www.codacy.com/gh/ronappleton/tile38-php-client/dashboard?utm_source=github.com&utm_medium=referral&utm_content=ronappleton/tile38-php-client&utm_campaign=Badge_Grade)
+[![CI](https://github.com/appengine-ltd/tile38-php-client/actions/workflows/ci.yml/badge.svg)](https://github.com/appengine-ltd/tile38-php-client/actions/workflows/ci.yml)
+[![License](https://poser.pugx.org/ronappleton/tile38-php-client/license)](https://packagist.org/packages/ronappleton/tile38-php-client)
+[![PHP Version Require](https://poser.pugx.org/ronappleton/tile38-php-client/require/php)](https://packagist.org/packages/ronappleton/tile38-php-client)
 
-GeoJSON objects are provided by the
-[php-geojson](https://github.com/ronappleton/php-geojson) object builder, which
-is a dependency of this package.
+The client uses [PHP GeoJSON](https://github.com/appengine-ltd/php-geojson) for GeoJSON objects.
+Its public namespace is `AppEngine\GeoJson`.
+
+## Requirements
+
+- PHP 8.3 or later
+- The `ext-redis` extension
+- Tile38 1.13.0 or later; command and option minimums are listed below
 
 ## Installation
+
+Install the package with Composer:
 
 ```bash
 composer require ronappleton/tile38-php-client
 ```
 
-This library requires PHP >= 8.3 and the `ext-redis` extension.
-
-## Usage
+## Quick start
 
 ```php
-use RonAppleton\GeoJson\Enums\GeoJsonType;
-use RonAppleton\GeoJson\Objects\Factory;
+use AppEngine\GeoJson\Enums\GeoJsonType;
+use AppEngine\GeoJson\Objects\Factory;
 use Ronappleton\Tile38PhpClient\Clients\Tile38;
 use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
 use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
@@ -33,7 +41,7 @@ $client = new Tile38('127.0.0.1', 9851);
 // Set a point.
 $client->set('fleet', 'truck1', Point::make(33.5123, -112.2693))->execute();
 
-// Set a GeoJSON object built with php-geojson.
+// Set a GeoJSON object built with PHP GeoJSON.
 $point = Factory::make(GeoJsonType::Point);
 $point->setPoints(-112.2693, 33.5123);
 

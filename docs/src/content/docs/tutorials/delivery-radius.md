@@ -60,8 +60,8 @@ Zones aren't always rectangles. Store the zone as a GeoJSON polygon and use
 `INTERSECTS` (overlaps) or `WITHIN` (fully inside):
 
 ```php
-use RonAppleton\GeoJson\Enums\GeoJsonType;
-use RonAppleton\GeoJson\Objects\Factory;
+use AppEngine\GeoJson\Enums\GeoJsonType;
+use AppEngine\GeoJson\Objects\Factory;
 use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
 
 $zone = Factory::make(GeoJsonType::Polygon);

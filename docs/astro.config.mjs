@@ -17,12 +17,12 @@ export default defineConfig({
         {
           icon: "github",
           label: "GitHub",
-          href: "https://github.com/ronappleton/tile38-php-client",
+          href: "https://github.com/appengine-ltd/tile38-php-client",
         },
       ],
       editLink: {
         baseUrl:
-          "https://github.com/ronappleton/tile38-php-client/edit/master/docs/",
+          "https://github.com/appengine-ltd/tile38-php-client/edit/master/docs/",
       },
       components: {
         Hero: "./src/components/Hero.astro",
