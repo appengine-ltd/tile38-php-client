@@ -15,7 +15,7 @@ use Ronappleton\Tile38PhpClient\Tests\Support\RedisStub;
 
 class KeyCommandTest extends CommandTestCase
 {
-    protected const COMMANDS = [
+    protected const array COMMANDS = [
         'bounds' => ['fleet'],
         'del' => ['fleet', 'truck1'],
         'drop' => ['fleet'],
