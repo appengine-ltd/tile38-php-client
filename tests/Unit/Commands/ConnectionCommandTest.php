@@ -6,7 +6,7 @@ namespace Ronappleton\Tile38PhpClient\Tests\Unit\Commands;
 
 class ConnectionCommandTest extends CommandTestCase
 {
-    protected const array COMMANDS = [
+    protected const COMMANDS = [
         'auth' => ['secret'],
         'output' => ['json'],
         'ping' => [],
