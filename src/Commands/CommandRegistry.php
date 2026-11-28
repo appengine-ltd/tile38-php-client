@@ -72,7 +72,7 @@ use Ronappleton\Tile38PhpClient\Commands\Webhook\Sethook;
  */
 final class CommandRegistry
 {
-    public const COMMANDS = [
+    public const array COMMANDS = [
 
         'aof' => Aof::class,
         'aofmd5' => Aofmd5::class,
