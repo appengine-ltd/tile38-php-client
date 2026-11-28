@@ -16,7 +16,7 @@ is a dependency of this package.
 composer require ronappleton/tile38-php-client
 ```
 
-This library requires PHP >= 8.1 and the `ext-redis` extension.
+This library requires PHP >= 8.3 and the `ext-redis` extension.
 
 ## Usage
 
@@ -55,10 +55,11 @@ $client->setchan('warehouse', SearchType::Nearby, 'fleet', Point::make(33.5123, 
 
 ## Commands Covered
 
-The **Since** column is the first Tile38 release the command is known to work
-with. The integration test suite (see below) verifies every implemented command
-against Tile38 `1.13.0`, `1.17.0`, `1.22.0`, `1.25.0`, `1.30.0`, `1.33.0` and
-`1.38.0`.
+The client supports Tile38 `1.13.0` and newer. The **Since** column is the
+first Tile38 release each command is known to work with; newer commands and
+options require their listed minimum version. The integration suite tests the
+supported range at Tile38 `1.13.0`, `1.17.0`, `1.22.0`, `1.25.0`, `1.30.0`,
+`1.33.0` and `1.38.0`.
 
 | Group       | Command Name   | Command | Since   |
 | ----------- | -------------- | ------- | ------- |
