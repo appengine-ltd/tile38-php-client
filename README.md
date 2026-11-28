@@ -9,8 +9,8 @@ structured GeoJSON values.
 [![License](https://poser.pugx.org/ronappleton/tile38-php-client/license)](https://packagist.org/packages/ronappleton/tile38-php-client)
 [![PHP Version Require](https://poser.pugx.org/ronappleton/tile38-php-client/require/php)](https://packagist.org/packages/ronappleton/tile38-php-client)
 
-The client uses [PHP GeoJSON](https://github.com/appengine-ltd/php-geojson) for GeoJSON objects.
-Its public namespace is `AppEngine\GeoJson`.
+The client uses [PHP GeoJSON](https://github.com/appengine-ltd/php-geojson) for GeoJSON objects,
+provided under the `AppEngine\GeoJson` namespace.
 
 ## Requirements
 
@@ -25,6 +25,12 @@ Install the package with Composer:
 ```bash
 composer require ronappleton/tile38-php-client
 ```
+
+### Upgrading from 2.x
+
+Version 3 moves the client namespace to `AppEngine\Tile38PhpClient`. Update imports from
+`Ronappleton\Tile38PhpClient` to `AppEngine\Tile38PhpClient`. The Composer package name is
+unchanged.
 
 ## Quick start
 

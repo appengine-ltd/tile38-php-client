@@ -15,8 +15,8 @@
     },
     "authors": [
         {
-            "name": "Ron Appleton",
-            "email": "ron.appleton@gmail.com"
+            "name": "App Engine Ltd",
+            "homepage": "https://github.com/appengine-ltd"
         }
     ],
     "minimum-stability": "stable",
