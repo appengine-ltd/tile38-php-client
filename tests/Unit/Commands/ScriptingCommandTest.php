@@ -6,7 +6,7 @@ namespace Ronappleton\Tile38PhpClient\Tests\Unit\Commands;
 
 class ScriptingCommandTest extends CommandTestCase
 {
-    protected const COMMANDS = [
+    protected const array COMMANDS = [
         'eval' => ['return KEYS[1]', 1, 'mykey'],
         'evalsha' => ['d8bc1591', 0],
         'evalna' => ['return 1', 0],
