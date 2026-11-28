@@ -18,10 +18,11 @@ jobs:
         uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php }}
+          extensions: :redis
           coverage: none
 
       - name: Install dependencies
-        run: composer update --no-interaction --prefer-dist --ignore-platform-req=ext-redis
+        run: composer install --no-interaction --prefer-dist --ignore-platform-req=ext-redis
 
       - name: Run tests
         run: composer test
