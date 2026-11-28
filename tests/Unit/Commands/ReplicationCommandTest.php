@@ -6,7 +6,7 @@ namespace Ronappleton\Tile38PhpClient\Tests\Unit\Commands;
 
 class ReplicationCommandTest extends CommandTestCase
 {
-    protected const COMMANDS = [
+    protected const array COMMANDS = [
         'aof' => [],
         'aofmd5' => [100, 64],
         'aofshrink' => [],
