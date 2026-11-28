@@ -11,7 +11,7 @@ use Ronappleton\Tile38PhpClient\Tests\Support\RedisStub;
 
 class WebhookCommandTest extends CommandTestCase
 {
-    protected const array COMMANDS = [
+    protected const COMMANDS = [
         'delhook' => ['warehouse'],
         'pdelhook' => ['ware*'],
         'hooks' => ['ware*'],
