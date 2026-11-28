@@ -48,12 +48,12 @@ GeoHash::make('9tbnwg'); // HASH 9tbnwg
 ## GeoJSON (php-geojson)
 
 Full GeoJSON objects are built with the
-[php-geojson](https://github.com/ronappleton/php-geojson) package and wrapped
+[php-geojson](https://github.com/appengine-ltd/php-geojson) package and wrapped
 with `GeoJson`:
 
 ```php
-use RonAppleton\GeoJson\Enums\GeoJsonType;
-use RonAppleton\GeoJson\Objects\Factory;
+use AppEngine\GeoJson\Enums\GeoJsonType;
+use AppEngine\GeoJson\Objects\Factory;
 use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
 
 $point = Factory::make(GeoJsonType::Point);
@@ -66,8 +66,8 @@ Any GeoJSON type works: `Point`, `LineString`, `Polygon`, `MultiPolygon`,
 `Feature`, `FeatureCollection`, and more:
 
 ```php
-use RonAppleton\GeoJson\Enums\GeoJsonType;
-use RonAppleton\GeoJson\Objects\Factory;
+use AppEngine\GeoJson\Enums\GeoJsonType;
+use AppEngine\GeoJson\Objects\Factory;
 
 $lineString = Factory::make(GeoJsonType::LineString);
 

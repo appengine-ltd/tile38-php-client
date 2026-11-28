@@ -17,13 +17,13 @@ Properties are polygons built with php-geojson. A simplified house footprint:
 
 ```php
 use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use RonAppleton\GeoJson\Enums\GeoJsonType;
-use RonAppleton\GeoJson\Objects\Factory;
+use AppEngine\GeoJson\Enums\GeoJsonType;
+use AppEngine\GeoJson\Objects\Factory;
 use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
 
 $client = new Tile38('127.0.0.1', 9851);
 
-function polygonFromRing(array $ring): \RonAppleton\GeoJson\Interfaces\GeoJsonObject
+function polygonFromRing(array $ring): \AppEngine\GeoJson\Interfaces\GeoJsonObject
 {
     $polygon = Factory::make(GeoJsonType::Polygon);
     $points = array_map(

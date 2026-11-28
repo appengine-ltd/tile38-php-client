@@ -4,24 +4,24 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "da88bf5c09c41f4a8ea5ba32e17dcc38",
+    "content-hash": "beedee65b1d76df620e8c850de54463e",
     "packages": [
         {
             "name": "ronappleton/php-geojson",
-            "version": "v1.0.0",
+            "version": "2.x-dev",
             "source": {
                 "type": "git",
-                "url": "https://github.com/ronappleton/php-geojson.git",
-                "reference": "ed826494ec1e7c15c20f53d6515e47f871ee15ed"
+                "url": "https://github.com/appengine-ltd/php-geojson.git",
+                "reference": "3e1a4d753e90888a8d53fe0f7fbbb6c23599e1f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ronappleton/php-geojson/zipball/ed826494ec1e7c15c20f53d6515e47f871ee15ed",
-                "reference": "ed826494ec1e7c15c20f53d6515e47f871ee15ed",
+                "url": "https://api.github.com/repos/appengine-ltd/php-geojson/zipball/3e1a4d753e90888a8d53fe0f7fbbb6c23599e1f5",
+                "reference": "3e1a4d753e90888a8d53fe0f7fbbb6c23599e1f5",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.1"
+                "php": ">=8.3"
             },
             "require-dev": {
                 "phpunit/phpunit": "^10.5",
@@ -30,12 +30,32 @@
                 "webimpress/coding-standard": "^1.3"
             },
             "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "RonAppleton\\GeoJson\\": "src/"
+            "extra": {
+                "branch-alias": {
+                    "dev-2.x": "2.0.x-dev"
                 }
             },
-            "notification-url": "https://packagist.org/downloads/",
+            "autoload": {
+                "psr-4": {
+                    "AppEngine\\GeoJson\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "AppEngine\\GeoJson\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ],
+                "cs": [
+                    "phpcs --standard=ruleset.xml src tests"
+                ],
+                "cs:fix": [
+                    "phpcbf --standard=ruleset.xml src tests"
+                ]
+            },
             "license": [
                 "MIT"
             ],
@@ -47,10 +67,10 @@
             ],
             "description": "GeoJSON object builder.",
             "support": {
-                "issues": "https://github.com/ronappleton/php-geojson/issues",
-                "source": "https://github.com/ronappleton/php-geojson/tree/v1.0.0"
+                "source": "https://github.com/appengine-ltd/php-geojson/tree/2.x",
+                "issues": "https://github.com/appengine-ltd/php-geojson/issues"
             },
-            "time": "2026-08-13T21:26:18+00:00"
+            "time": "2026-11-28T12:56:31+00:00"
         }
     ],
     "packages-dev": [
@@ -2051,16 +2071,18 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "ronappleton/php-geojson": 20
+    },
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=8.1",
+        "php": ">=8.3",
         "ext-redis": "*"
     },
     "platform-dev": {},
     "platform-overrides": {
         "php": "8.3"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

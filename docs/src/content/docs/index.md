@@ -15,7 +15,7 @@ hero:
       icon: rocket
       variant: primary
     - text: View on GitHub
-      link: https://github.com/ronappleton/tile38-php-client
+      link: https://github.com/appengine-ltd/tile38-php-client
       icon: external
 ---
 

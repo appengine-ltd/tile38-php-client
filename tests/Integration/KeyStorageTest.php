@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace Ronappleton\Tile38PhpClient\Tests\Integration;
 
 use PHPUnit\Framework\TestCase;
-use RonAppleton\GeoJson\Enums\GeoJsonType;
-use RonAppleton\GeoJson\Objects\Factory;
+use AppEngine\GeoJson\Enums\GeoJsonType;
+use AppEngine\GeoJson\Objects\Factory;
 use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
 use Ronappleton\Tile38PhpClient\Commands\Objects\GeoHash;
 use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;

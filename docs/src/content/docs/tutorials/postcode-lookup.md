@@ -99,8 +99,8 @@ Centroids are fast but approximate. If you need the exact containing postcode,
 store postcode boundary polygons as GeoJSON and use `WITHIN` instead:
 
 ```php
-use RonAppleton\GeoJson\Enums\GeoJsonType;
-use RonAppleton\GeoJson\Objects\Factory;
+use AppEngine\GeoJson\Enums\GeoJsonType;
+use AppEngine\GeoJson\Objects\Factory;
 use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
 
 // $polygon is a php-geojson Polygon built from the boundary coordinates.
