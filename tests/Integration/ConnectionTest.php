@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Tests\Integration;
+namespace AppEngine\Tile38PhpClient\Tests\Integration;
 
 use PHPUnit\Framework\TestCase;
 

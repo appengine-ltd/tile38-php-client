@@ -13,8 +13,8 @@ rest of your system.
 `SETHOOK` takes a name, an endpoint, and a geofenced search:
 
 ```php
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client->sethook(
     'warehouse',

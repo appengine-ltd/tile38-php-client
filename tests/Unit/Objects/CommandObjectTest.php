@@ -2,21 +2,21 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Tests\Unit\Objects;
+namespace AppEngine\Tile38PhpClient\Tests\Unit\Objects;
 
 use PHPUnit\Framework\TestCase;
 use AppEngine\GeoJson\Enums\GeoJsonType;
 use AppEngine\GeoJson\Objects\Factory;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Circle;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoHash;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
-use Ronappleton\Tile38PhpClient\Commands\Objects\QuadKey;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Sector;
-use Ronappleton\Tile38PhpClient\Commands\Objects\StringValue;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Tile;
-use Ronappleton\Tile38PhpClient\Exceptions\InvalidGeoJson;
+use AppEngine\Tile38PhpClient\Commands\Objects\Bounds;
+use AppEngine\Tile38PhpClient\Commands\Objects\Circle;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoHash;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoJson;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Commands\Objects\QuadKey;
+use AppEngine\Tile38PhpClient\Commands\Objects\Sector;
+use AppEngine\Tile38PhpClient\Commands\Objects\StringValue;
+use AppEngine\Tile38PhpClient\Commands\Objects\Tile;
+use AppEngine\Tile38PhpClient\Exceptions\InvalidGeoJson;
 
 class CommandObjectTest extends TestCase
 {

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Commands\Objects;
+namespace AppEngine\Tile38PhpClient\Commands\Objects;
 
-use Ronappleton\Tile38PhpClient\Commands\Interfaces\CommandObject;
+use AppEngine\Tile38PhpClient\Commands\Interfaces\CommandObject;
 
 class Point implements CommandObject
 {

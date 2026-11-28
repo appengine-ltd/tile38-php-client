@@ -31,10 +31,10 @@ composer require ronappleton/tile38-php-client
 ```php
 use AppEngine\GeoJson\Enums\GeoJsonType;
 use AppEngine\GeoJson\Objects\Factory;
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoJson;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
 
 $client = new Tile38('127.0.0.1', 9851);
 

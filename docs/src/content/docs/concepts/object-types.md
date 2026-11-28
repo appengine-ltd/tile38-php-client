@@ -6,7 +6,7 @@ description:
 ---
 
 Tile38 stores five kinds of objects. Each maps to a builder in
-`Ronappleton\Tile38PhpClient\Commands\Objects`.
+`AppEngine\Tile38PhpClient\Commands\Objects`.
 
 ## Point
 
@@ -14,7 +14,7 @@ A latitude/longitude, with an optional **Z** coordinate (elevation, timestamp,
 …).
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 Point::make(51.5007, -0.1246);        // POINT 51.5007 -0.1246
 Point::make(51.5007, -0.1246, 10.0);  // POINT 51.5007 -0.1246 10
@@ -29,7 +29,7 @@ A minimum bounding rectangle: southwest latitude, southwest longitude, northeast
 latitude, northeast longitude.
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
+use AppEngine\Tile38PhpClient\Commands\Objects\Bounds;
 
 Bounds::make(33.7840, -112.1520, 33.7848, -112.1512);
 // BOUNDS 33.784 -112.152 33.7848 -112.1512
@@ -40,7 +40,7 @@ Bounds::make(33.7840, -112.1520, 33.7848, -112.1512);
 A geohash string.
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoHash;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoHash;
 
 GeoHash::make('9tbnwg'); // HASH 9tbnwg
 ```
@@ -54,7 +54,7 @@ with `GeoJson`:
 ```php
 use AppEngine\GeoJson\Enums\GeoJsonType;
 use AppEngine\GeoJson\Objects\Factory;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoJson;
 
 $point = Factory::make(GeoJsonType::Point);
 $point->setPoints(-0.1246, 51.5007); // NOTE: GeoJSON is longitude, latitude
@@ -93,7 +93,7 @@ Plain strings are stored with `StringValue` and searched with the `SEARCH`
 command.
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\StringValue;
+use AppEngine\Tile38PhpClient\Commands\Objects\StringValue;
 
 $client->set('users', 'alice', StringValue::make('London'))->execute();
 ```
@@ -104,7 +104,7 @@ For `WITHIN` and `INTERSECTS`, the same namespace also provides `Circle`,
 `Tile`, `QuadKey`, `Sector`, and `Roam` (for `NEARBY` roaming geofences).
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\Circle;
+use AppEngine\Tile38PhpClient\Commands\Objects\Circle;
 
 $client->intersects('fleet', Circle::make(51.5, -0.12, 1000))->ids()->execute();
 ```

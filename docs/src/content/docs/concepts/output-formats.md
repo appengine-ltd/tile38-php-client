@@ -34,7 +34,7 @@ The output format is emitted after all search modifiers (see
 projection:
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client->set('fleet', 'truck1', Point::make(51.5, -0.12))->execute();
 

@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Commands\Channel;
+namespace AppEngine\Tile38PhpClient\Commands\Channel;
 
-use Ronappleton\Tile38PhpClient\Commands\Abstracts\Command;
-use Ronappleton\Tile38PhpClient\Commands\Traits\HasSearchOptions;
+use AppEngine\Tile38PhpClient\Commands\Abstracts\Command;
+use AppEngine\Tile38PhpClient\Commands\Traits\HasSearchOptions;
 
 class Setchan extends Command
 {

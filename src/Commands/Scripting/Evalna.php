@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Commands\Scripting;
+namespace AppEngine\Tile38PhpClient\Commands\Scripting;
 
-use Ronappleton\Tile38PhpClient\Commands\Abstracts\Command;
+use AppEngine\Tile38PhpClient\Commands\Abstracts\Command;
 
 class Evalna extends Command
 {

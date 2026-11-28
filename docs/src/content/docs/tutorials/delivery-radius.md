@@ -19,8 +19,8 @@ that zone, weighted by price, in one query.
 ## Seed an order
 
 ```php
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client = new Tile38('127.0.0.1', 9851);
 
@@ -62,7 +62,7 @@ Zones aren't always rectangles. Store the zone as a GeoJSON polygon and use
 ```php
 use AppEngine\GeoJson\Enums\GeoJsonType;
 use AppEngine\GeoJson\Objects\Factory;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoJson;
 
 $zone = Factory::make(GeoJsonType::Polygon);
 

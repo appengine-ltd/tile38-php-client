@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Tests\Unit\Commands;
+namespace AppEngine\Tile38PhpClient\Tests\Unit\Commands;
 
-use Ronappleton\Tile38PhpClient\Commands\Key\Fset;
-use Ronappleton\Tile38PhpClient\Commands\Key\Get;
-use Ronappleton\Tile38PhpClient\Commands\Key\Jget;
-use Ronappleton\Tile38PhpClient\Commands\Key\Set;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoHash;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
-use Ronappleton\Tile38PhpClient\Tests\Support\RedisStub;
+use AppEngine\Tile38PhpClient\Commands\Key\Fset;
+use AppEngine\Tile38PhpClient\Commands\Key\Get;
+use AppEngine\Tile38PhpClient\Commands\Key\Jget;
+use AppEngine\Tile38PhpClient\Commands\Key\Set;
+use AppEngine\Tile38PhpClient\Commands\Objects\Bounds;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoHash;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Tests\Support\RedisStub;
 
 class KeyCommandTest extends CommandTestCase
 {

@@ -37,7 +37,7 @@ Create a quick sanity check:
 
 require 'vendor/autoload.php';
 
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
 
 $client = new Tile38('127.0.0.1', 9851);
 

@@ -22,8 +22,8 @@ little Lua does the matching.
 ## Seed drivers
 
 ```php
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client = new Tile38('127.0.0.1', 9851);
 
@@ -48,7 +48,7 @@ $client->set('jobs', 'job-9001', Point::make(51.5074, -0.1278))
 A `NEARBY` geofence on `jobs` fires on every `set`:
 
 ```php
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
 
 $client->sethook(
     'dispatch',

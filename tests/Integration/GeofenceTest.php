@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Tests\Integration;
+namespace AppEngine\Tile38PhpClient\Tests\Integration;
 
 use PHPUnit\Framework\TestCase;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
 
 use function array_column;
 

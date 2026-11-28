@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Tests\Integration;
+namespace AppEngine\Tile38PhpClient\Tests\Integration;
 
 use function array_column;
 use function array_filter;
@@ -12,7 +12,7 @@ use function is_array;
 use function is_string;
 
 use PHPUnit\Framework\TestCase;
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
 
 use function bin2hex;
 use function getenv;
