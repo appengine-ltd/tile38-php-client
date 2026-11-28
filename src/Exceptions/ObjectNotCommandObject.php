@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Exceptions;
+namespace AppEngine\Tile38PhpClient\Exceptions;
 
 use RuntimeException;
 use Throwable;
@@ -14,7 +14,7 @@ class ObjectNotCommandObject extends RuntimeException
     public function __construct(string $class, int $code = 0, ?Throwable $previous = null)
     {
         $message = sprintf(
-            'Class [%s] does not implement Ronappleton\Tile38PhpClient\Commands\Interfaces\CommandObject',
+            'Class [%s] does not implement AppEngine\Tile38PhpClient\Commands\Interfaces\CommandObject',
             $class,
         );
 

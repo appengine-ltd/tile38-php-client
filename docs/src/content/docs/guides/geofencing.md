@@ -13,8 +13,8 @@ crosses the search area, Tile38 fires an event. You receive those events over a
 `setchan` builds a geofence from a search. You must call `->fence()`:
 
 ```php
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client->setchan('warehouse', SearchType::Nearby, 'fleet', Point::make(51.5, -0.12, 500))
     ->fence()
@@ -30,8 +30,8 @@ whenever a fleet object moves within 500 m of the point.
 `SearchType`:
 
 ```php
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Commands\Objects\Bounds;
 
 $client->setchan('zones', SearchType::Within, 'fleet', Bounds::make(51.3, -0.3, 51.7, 0.1))
     ->fence()

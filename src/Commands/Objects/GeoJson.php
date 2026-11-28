@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Commands\Objects;
+namespace AppEngine\Tile38PhpClient\Commands\Objects;
 
 use JsonException;
 use AppEngine\GeoJson\Abstracts\GeoJsonObject as BaseGeoJsonObject;
 use AppEngine\GeoJson\Enums\GeoJsonType;
-use Ronappleton\Tile38PhpClient\Commands\Interfaces\CommandObject;
-use Ronappleton\Tile38PhpClient\Exceptions\InvalidGeoJson;
+use AppEngine\Tile38PhpClient\Commands\Interfaces\CommandObject;
+use AppEngine\Tile38PhpClient\Exceptions\InvalidGeoJson;
 
 use function json_encode;
 

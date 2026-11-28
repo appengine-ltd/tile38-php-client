@@ -16,15 +16,15 @@ require __DIR__ . '/../../vendor/autoload.php';
 
 use AppEngine\GeoJson\Enums\GeoJsonType;
 use AppEngine\GeoJson\Objects\Factory;
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Circle;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoHash;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Roam;
-use Ronappleton\Tile38PhpClient\Commands\Objects\StringValue;
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\Bounds;
+use AppEngine\Tile38PhpClient\Commands\Objects\Circle;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoHash;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoJson;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Commands\Objects\Roam;
+use AppEngine\Tile38PhpClient\Commands\Objects\StringValue;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
 
 $host = getenv('TILE38_HOST') ?: '127.0.0.1';
 $port = (int) (getenv('TILE38_PORT') ?: '9851');

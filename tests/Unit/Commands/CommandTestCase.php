@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Tests\Unit\Commands;
+namespace AppEngine\Tile38PhpClient\Tests\Unit\Commands;
 
 use PHPUnit\Framework\TestCase;
-use Ronappleton\Tile38PhpClient\Commands\CommandRegistry;
-use Ronappleton\Tile38PhpClient\Commands\Interfaces\Command;
-use Ronappleton\Tile38PhpClient\Tests\Support\RedisStub;
+use AppEngine\Tile38PhpClient\Commands\CommandRegistry;
+use AppEngine\Tile38PhpClient\Commands\Interfaces\Command;
+use AppEngine\Tile38PhpClient\Tests\Support\RedisStub;
 
 use function array_map;
 use function strtoupper;

@@ -25,8 +25,8 @@ SW1A3AA,51.5060,-0.1300
 Load them with `SET`: an id per postcode, a point for its centroid:
 
 ```php
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client = new Tile38('127.0.0.1', 9851);
 
@@ -101,7 +101,7 @@ store postcode boundary polygons as GeoJSON and use `WITHIN` instead:
 ```php
 use AppEngine\GeoJson\Enums\GeoJsonType;
 use AppEngine\GeoJson\Objects\Factory;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoJson;
 
 // $polygon is a php-geojson Polygon built from the boundary coordinates.
 $client->set('boundaries', 'SW1A1AA', GeoJson::make($polygon))->execute();

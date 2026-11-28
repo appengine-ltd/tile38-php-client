@@ -5,18 +5,18 @@
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "Ronappleton\\Tile38PhpClient\\": "src/"
+            "AppEngine\\Tile38PhpClient\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Ronappleton\\Tile38PhpClient\\Tests\\": "tests/"
+            "AppEngine\\Tile38PhpClient\\Tests\\": "tests/"
         }
     },
     "authors": [
         {
-            "name": "Ron Appleton",
-            "email": "ron.appleton@gmail.com"
+            "name": "App Engine Ltd",
+            "homepage": "https://github.com/appengine-ltd"
         }
     ],
     "minimum-stability": "stable",
@@ -47,7 +47,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-2.x": "2.0.x-dev"
+            "dev-3.x": "3.0.x-dev"
         }
     }
 }

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Commands\Utility;
+namespace AppEngine\Tile38PhpClient\Commands\Utility;
 
-use Ronappleton\Tile38PhpClient\Commands\Abstracts\Command;
+use AppEngine\Tile38PhpClient\Commands\Abstracts\Command;
 
 class Test extends Command
 {

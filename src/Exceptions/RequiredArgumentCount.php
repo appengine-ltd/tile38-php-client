@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Exceptions;
+namespace AppEngine\Tile38PhpClient\Exceptions;
 
 use RuntimeException;
 use Throwable;

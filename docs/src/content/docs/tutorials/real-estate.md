@@ -16,10 +16,10 @@ this coordinate inside?" for reverse lookups.
 Properties are polygons built with php-geojson. A simplified house footprint:
 
 ```php
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
 use AppEngine\GeoJson\Enums\GeoJsonType;
 use AppEngine\GeoJson\Objects\Factory;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoJson;
 
 $client = new Tile38('127.0.0.1', 9851);
 
@@ -48,7 +48,7 @@ $client->set('properties', 'p-1001', GeoJson::make(
 Buyers drew a box on the map:
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
+use AppEngine\Tile38PhpClient\Commands\Objects\Bounds;
 
 $result = $client->intersects('properties', Bounds::make(51.49, -0.15, 51.52, -0.12))
     ->where('price', 300000, 600000)
@@ -88,7 +88,7 @@ The radius of `0` meters keeps the search effectively point-based.
 Blend the primitives: nearest properties, filtered, ordered by distance:
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $result = $client->nearby('properties', Point::make(51.505, -0.135, 2000))
     ->where('price', 300000, 600000)

@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Tests\Unit\Commands;
+namespace AppEngine\Tile38PhpClient\Tests\Unit\Commands;
 
-use Ronappleton\Tile38PhpClient\Commands\Channel\Setchan;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
-use Ronappleton\Tile38PhpClient\Tests\Support\RedisStub;
+use AppEngine\Tile38PhpClient\Commands\Channel\Setchan;
+use AppEngine\Tile38PhpClient\Commands\Objects\Bounds;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Tests\Support\RedisStub;
 
 class ChannelCommandTest extends CommandTestCase
 {

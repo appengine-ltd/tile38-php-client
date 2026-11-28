@@ -4,8 +4,8 @@ import { Code } from 'astro/components';
 const { data } = Astro.locals.starlightRoute.entry;
 const { title = data.title, tagline, actions = [] } = data.hero || {};
 
-const snippet = `use Ronappleton\\Tile38PhpClient\\Clients\\Tile38;
-use Ronappleton\\Tile38PhpClient\\Commands\\Objects\\Point;
+const snippet = `use AppEngine\\Tile38PhpClient\\Clients\\Tile38;
+use AppEngine\\Tile38PhpClient\\Commands\\Objects\\Point;
 
 $client = new Tile38('127.0.0.1', 9851);
 

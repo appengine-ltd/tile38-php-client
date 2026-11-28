@@ -13,8 +13,8 @@ set time: no cron job required.
 `EX` sets an expiry in seconds on the object:
 
 ```php
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client = new Tile38('127.0.0.1', 9851);
 

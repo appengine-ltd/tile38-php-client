@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Commands\Traits;
+namespace AppEngine\Tile38PhpClient\Commands\Traits;
 
 trait HasOutputOptions
 {

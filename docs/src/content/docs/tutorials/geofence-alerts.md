@@ -15,9 +15,9 @@ the moment something enters or exits.
 A geofenced channel watches a search and publishes events:
 
 ```php
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
 
 $client = new Tile38('127.0.0.1', 9851);
 
@@ -68,7 +68,7 @@ $client->setchan('fast-entries', SearchType::Nearby, 'fleet', Point::make(51.5, 
 ## Trigger a set to see it work
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client->set('fleet', 'truck-12', Point::make(51.501, -0.121))
     ->field('speed', 80)

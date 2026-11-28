@@ -2,17 +2,34 @@ name: CI
 
 on:
   push:
+    branches: [master]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64, appengine-security]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     strategy:
       fail-fast: false
       matrix:
         php: ['8.3', '8.4', '8.5']
     steps:
       - uses: actions/checkout@v4
+
+      - name: Provide sudo compatibility on the root runner
+        run: |
+          printf 'Runner identity: uid=%s user=%s\n' "$(id -u)" "$(id -un)"
+          printf 'sudo executable: %s\n' "$(command -v sudo || echo missing)"
+          if [ "$(id -u)" -eq 0 ] && ! command -v sudo >/dev/null 2>&1; then
+            mkdir -p "$RUNNER_TEMP/appengine-bin"
+            printf '#!/bin/sh\nexec "$@"\n' > "$RUNNER_TEMP/appengine-bin/sudo"
+            chmod +x "$RUNNER_TEMP/appengine-bin/sudo"
+            echo "$RUNNER_TEMP/appengine-bin" >> "$GITHUB_PATH"
+          elif ! command -v sudo >/dev/null 2>&1; then
+            echo '::error::The runner user is not root and sudo is not installed on the host.'
+            exit 1
+          fi
 
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
@@ -31,7 +48,8 @@ jobs:
         run: composer cs
 
   integration:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64, appengine-security]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     strategy:
       fail-fast: false
       matrix:
@@ -43,6 +61,20 @@ jobs:
           - 9851:9851
     steps:
       - uses: actions/checkout@v4
+
+      - name: Provide sudo compatibility on the root runner
+        run: |
+          printf 'Runner identity: uid=%s user=%s\n' "$(id -u)" "$(id -un)"
+          printf 'sudo executable: %s\n' "$(command -v sudo || echo missing)"
+          if [ "$(id -u)" -eq 0 ] && ! command -v sudo >/dev/null 2>&1; then
+            mkdir -p "$RUNNER_TEMP/appengine-bin"
+            printf '#!/bin/sh\nexec "$@"\n' > "$RUNNER_TEMP/appengine-bin/sudo"
+            chmod +x "$RUNNER_TEMP/appengine-bin/sudo"
+            echo "$RUNNER_TEMP/appengine-bin" >> "$GITHUB_PATH"
+          elif ! command -v sudo >/dev/null 2>&1; then
+            echo '::error::The runner user is not root and sudo is not installed on the host.'
+            exit 1
+          fi
 
       - name: Setup PHP
         uses: shivammathur/setup-php@v2

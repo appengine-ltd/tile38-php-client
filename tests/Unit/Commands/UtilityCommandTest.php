@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Tests\Unit\Commands;
+namespace AppEngine\Tile38PhpClient\Tests\Unit\Commands;
 
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
-use Ronappleton\Tile38PhpClient\Commands\Utility\Raw;
-use Ronappleton\Tile38PhpClient\Tests\Support\RedisStub;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Commands\Utility\Raw;
+use AppEngine\Tile38PhpClient\Tests\Support\RedisStub;
 
 class UtilityCommandTest extends CommandTestCase
 {

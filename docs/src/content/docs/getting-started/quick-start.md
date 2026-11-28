@@ -10,7 +10,7 @@ options, then `execute()` sends it**: see
 ## 1. Connect
 
 ```php
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
 
 $client = new Tile38('127.0.0.1', 9851);
 ```
@@ -21,7 +21,7 @@ Store a truck at a point. `Point::make` takes **latitude, longitude** (Tile38's
 `POINT` order):
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client->set('fleet', 'truck1', Point::make(51.5007, -0.1246))->execute();
 ```

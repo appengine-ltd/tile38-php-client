@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Ronappleton\Tile38PhpClient\Commands\Search;
+namespace AppEngine\Tile38PhpClient\Commands\Search;
 
-use Ronappleton\Tile38PhpClient\Commands\Abstracts\Command;
-use Ronappleton\Tile38PhpClient\Commands\Interfaces\Timeout;
-use Ronappleton\Tile38PhpClient\Commands\Traits\HasSearchOptions;
-use Ronappleton\Tile38PhpClient\Commands\Traits\HasTimeout;
+use AppEngine\Tile38PhpClient\Commands\Abstracts\Command;
+use AppEngine\Tile38PhpClient\Commands\Interfaces\Timeout;
+use AppEngine\Tile38PhpClient\Commands\Traits\HasSearchOptions;
+use AppEngine\Tile38PhpClient\Commands\Traits\HasTimeout;
 
 class Within extends Command implements Timeout
 {

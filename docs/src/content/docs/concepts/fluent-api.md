@@ -27,7 +27,7 @@ The client exposes every supported command through `__call`. The mapping lives
 in a single `CommandRegistry`, grouped by category:
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\CommandRegistry;
+use AppEngine\Tile38PhpClient\Commands\CommandRegistry;
 
 $class = CommandRegistry::COMMANDS['nearby']; // Search\Nearby
 ```
@@ -35,7 +35,7 @@ $class = CommandRegistry::COMMANDS['nearby']; // Search\Nearby
 Because the registry is the source of truth, unknown commands throw:
 
 ```php
-$client->doesNotExist(); // Ronappleton\Tile38PhpClient\Exceptions\CommandDoesNotExist
+$client->doesNotExist(); // AppEngine\Tile38PhpClient\Exceptions\CommandDoesNotExist
 ```
 
 ## Commands are cheap objects
@@ -61,7 +61,7 @@ Arguments are typed and formatted for you:
 - a `BackedEnum` (like `SearchType`) expands to its value.
 
 ```php
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
 
 $client->setchan('near-me', SearchType::Nearby, 'fleet', Point::make(51.5, -0.12, 500));
 ```

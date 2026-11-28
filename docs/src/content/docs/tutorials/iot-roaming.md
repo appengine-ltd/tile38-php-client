@@ -21,8 +21,8 @@ and fires when other objects come within `meters` of it.
 A `cars` collection holds the moving anchors:
 
 ```php
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $client = new Tile38('127.0.0.1', 9851);
 
@@ -39,8 +39,8 @@ $client->set('trackers', 'child-a', Point::make(51.5020, -0.1260))->execute();
 `trackers` key within 100 m of the car:
 
 ```php
-use Ronappleton\Tile38PhpClient\Commands\Objects\Roam;
-use Ronappleton\Tile38PhpClient\Enums\SearchType;
+use AppEngine\Tile38PhpClient\Commands\Objects\Roam;
+use AppEngine\Tile38PhpClient\Enums\SearchType;
 
 $client->setchan('car-7-zone', SearchType::Nearby, 'trackers', Roam::make('cars', 'car-7', 100.0))
     ->detect('enter,exit')
