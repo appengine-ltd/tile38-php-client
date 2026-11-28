@@ -6,7 +6,7 @@ namespace Ronappleton\Tile38PhpClient\Tests\Unit\Commands;
 
 class ServerCommandTest extends CommandTestCase
 {
-    protected const COMMANDS = [
+    protected const array COMMANDS = [
         'config' => ['get', 'requirepass'],
         'flushdb' => [],
         'gc' => [],
