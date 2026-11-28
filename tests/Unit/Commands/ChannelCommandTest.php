@@ -12,7 +12,7 @@ use Ronappleton\Tile38PhpClient\Tests\Support\RedisStub;
 
 class ChannelCommandTest extends CommandTestCase
 {
-    protected const array COMMANDS = [
+    protected const COMMANDS = [
         'chans' => ['*'],
         'delchan' => ['warehouse'],
         'pdelchan' => ['ware*'],
