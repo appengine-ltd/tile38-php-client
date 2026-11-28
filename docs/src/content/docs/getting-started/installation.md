@@ -5,7 +5,7 @@ description: Requirements and installation steps for the Tile38 PHP client.
 
 ## Requirements
 
-- **PHP >= 8.1**
+- **PHP >= 8.3**
 - **ext-redis**: the [phpredis](https://github.com/phpredis/phpredis) extension
 - **A Tile38 server**: 1.13.0 or newer (see
   [Version Compatibility](/reference/version-compatibility/))
